@@ -139,7 +139,7 @@ let firstTitle = document.querySelector(".title"); // seleccionar el primer elem
 **_querySelectorAll_**: se puede utilizar para seleccionar elementos html por su nombre de etiqueta o clase. Devuelve un nodeList que es un objeto tipo array que soporta métodos de array. Podemos utilizar **_bucle for_** o **_forEach_** para recorrer cada elemento de nodeList.
 
 ```js
-const allTitles = document.querySelectorAll('h1') # selects all the available h1 elements in the page
+const allTitles = document.querySelectorAll('h1') // selects all the available h1 elements in the page
 
 console.log(allTitles.length) // 4
 for (let i = 0; i < allTitles.length; i++) {
