@@ -410,6 +410,8 @@ Para comprobar el tipo de datos de un determinado valor, utilizamos el operador 
     console.log(typeof null) // tipo de objeto
     console.log(typeof undefined) // undefined
 
+Nota: `typeof null` devuelve `"object"` por razones históricas, aunque `null` es un valor primitivo.
+
 ## Comentarios
 
 Los comentarios en JavaScript son similares a los de otros lenguajes de programación. Los comentarios son importantes para hacer tu código más legible. Hay dos maneras de comentar:
