@@ -448,4 +448,4 @@ for(let i = 0; i <= 5; i++){
 
 🎉 Tebrikler ! 🎉
 
-[<< 6. Gün](../05_Day_Arrays/05_day_arrays.md) | [7. Gün >>](../07_Day_Functions/07_day_functions.md)
+[<< 5. Gün](../05_Day_Arrays/05_day_arrays.md) | [7. Gün >>](../07_Day_Functions/07_day_functions.md)
