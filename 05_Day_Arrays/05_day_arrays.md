@@ -264,6 +264,18 @@ let lastIndex = shoppingCart.length - 1;
 console.log(shoppingCart[lastIndex]) //  -> Sugar
 ```
 
+### Accessing an index that does not exist
+
+If we try to access an array index that does not exist, JavaScript returns `undefined`. Remember that array indexes start from 0, so the last valid index is always `array.length - 1`.
+
+```js
+const fruits = ["banana", "orange", "mango", "lemon"]
+
+console.log(fruits[3]) // lemon
+console.log(fruits[4]) // undefined (index 4 does not exist)
+```
+
+
 ### Modifying array element
 
 An array is mutable(modifiable). Once an array is created, we can modify the contents of the array elements.
