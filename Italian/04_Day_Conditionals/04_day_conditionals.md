@@ -325,7 +325,7 @@ isRaining
 
 1. Scrivere un codice in grado di dare voti agli studenti in base ai loro punteggi:
    - 80-100, A
-   - 70-89, B
+   - 70-79, B
    - 60-69, C
    - 50-59, D
    - 0-49, F
